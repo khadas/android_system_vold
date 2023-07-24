@@ -90,6 +90,7 @@ class Disk {
     status_t partitionPublic();
     status_t partitionPrivate();
     status_t partitionMixed(int8_t ratio);
+    bool isEntireDiskAsPartition(const int part);
 
   private:
     /* ID that uniquely references this disk */
