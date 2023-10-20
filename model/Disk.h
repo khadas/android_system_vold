@@ -56,6 +56,8 @@ class Disk {
         /* Flag that disk is Stub disk, i.e., disk that is managed from outside
          * Android (e.g., ARC++). */
         kStub = 1 << 5,
+        /* Flag that disk is PCIE storage */
+        kPcie = 1 << 6,
     };
 
     const std::string& getId() const { return mId; }
