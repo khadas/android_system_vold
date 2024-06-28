@@ -99,9 +99,9 @@ status_t Check(const std::string& source) {
                 return -1;
 
             case 8:
-                LOG(ERROR) << "Filesystem check failed (no filesystem)";
+                LOG(ERROR) << "Filesystem check failed (no filesystem), but will continue mount";
                 errno = ENODATA;
-                return -1;
+                return 0;
 
             case ETIMEDOUT:
                 LOG(ERROR) << "Filesystem check timed out";
